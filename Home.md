@@ -1,2 +1,7 @@
-Welcome to the michael_jackson_all wiki!
-first
+# 迈克尔杰克逊资源汇集
+
+## 专辑
+
+## 演唱会
+
+## 访谈
